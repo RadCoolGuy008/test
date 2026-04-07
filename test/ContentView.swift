@@ -29,7 +29,7 @@ struct ContentView: View {
                 Text("The value of n times n is \(n*n)")
             }
             if n > 0 {
-                Text("The value is less than \(n*n)")
+                Text("The value is less hi than \(n*n)")
             }
         }
         .padding()
